@@ -26,7 +26,7 @@ export const ProjectFacts = ({ project }: { project: ProjectsListType }) => {
   return (
     <aside className='lg:sticky lg:top-28 lg:self-start'>
       <dl className='grid grid-cols-2 lg:grid-cols-1 gap-x-6 gap-y-6 border-t border-muted-foreground/15 pt-6'>
-        <Fact label='When'>{project.period ?? project.year}</Fact>
+        <Fact label='When'>{project.year}</Fact>
         {project.role && (
           <Fact
             label='Role'
