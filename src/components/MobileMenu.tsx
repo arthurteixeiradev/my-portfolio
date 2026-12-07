@@ -2,7 +2,7 @@
 
 import { Button } from '@/components/ui/button'
 import { AnimatePresence, motion } from 'framer-motion'
-import { cn } from '@/lib/utils'
+import { cn, isActive } from '@/lib/utils'
 import { Menu, X } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
@@ -109,7 +109,7 @@ export const MobileMenu = ({ navItems }: MobileMenuProps) => {
                     onClick={toggleMenu}
                     className={cn(
                       'block px-4 py-3 text-center rounded-xl transition-colors text-base font-medium text-muted-foreground hover:bg-muted-foreground/10 hover:text-primary',
-                      pathname === href && 'text-primary font-semibold',
+                      isActive(pathname, href) && 'text-primary font-semibold',
                     )}
                   >
                     {label}

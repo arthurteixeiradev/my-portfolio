@@ -1,4 +1,10 @@
+export type ProjectHighlightType = {
+  title: string
+  text: string
+}
+
 export type ProjectsListType = {
+  slug: string
   year: string
   name: string
   description: string
@@ -8,4 +14,9 @@ export type ProjectsListType = {
   icon: string
   link: string
   technologies: string[]
+  summary?: string
+  role?: string
+  period?: string
+  overview?: string[]
+  highlights?: ProjectHighlightType[]
 }
