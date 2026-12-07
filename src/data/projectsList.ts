@@ -15,7 +15,6 @@ export const projectsList: ProjectsListType[] = [
     summary:
       'A prediction game for a group of friends: call the pole, the winner and the fastest lap, and let the ranking score itself.',
     role: 'Design, development and deployment',
-    period: 'Nov – Dec 2026',
     overview: [
       'Palpites F1 is a Formula 1 prediction game I built for a group of friends. Before each Grand Prix, everyone guesses who takes pole and at what time, who wins the race and who sets the fastest lap. The site scores the guesses on its own and keeps a season ranking.',
       'Sign-up is invite-only. I designed, built and deployed it end to end, with Next.js on Vercel and Supabase for the database, authentication and scheduled jobs.',
@@ -71,7 +70,6 @@ export const projectsList: ProjectsListType[] = [
     summary:
       'A fleet management platform with a web dashboard for administrators and a mobile app for employees.',
     role: 'Frontend development, web and mobile',
-    period: 'Aug 2025 – Mar 2026',
     overview: [
       'Docheck is a fleet management system built around the vehicle checklist. Employees fill it in on a mobile app, with photos, and administrators follow the condition of every vehicle, its pending issues and its maintenance from a web dashboard.',
       'I built the frontends with two teammates: the mobile app, written with Expo and React Native, and the Next.js web dashboard. The Java and Spring Boot backend was built by my teammates.',
@@ -133,7 +131,6 @@ export const projectsList: ProjectsListType[] = [
     summary:
       'The platform of a São Paulo art gallery: a public site where people browse lots and bid live, and an admin where the team runs the auctions.',
     role: 'Frontend Development Intern',
-    period: 'Jan – Apr 2025',
     overview: [
       'Blombô is an art gallery in São Paulo that runs auctions of art, wine, luxury accessories and designer furniture. The platform is split in three codebases: the public site where people sign up, browse the lots and bid, the admin the gallery team uses to set up and run each auction, and the email templates.',
       'I worked on the three as a frontend intern at VIFE Solutions, alongside another developer. In the public site I built sign-up, the lot pages and the live auction room. In the admin I built the home screen, the auction creation flow, the live operator area and the reports. In the emails, I built the templates.',
@@ -193,7 +190,6 @@ export const projectsList: ProjectsListType[] = [
     summary:
       'The website of a church community centered on worship and service, with its content edited in a headless CMS.',
     role: 'Frontend development',
-    period: 'Oct 2024 – Jul 2026',
     overview: [
       'Batista Ágape Church is a community of Christians whose greatest purpose is to worship and serve Jesus Christ. The site is where a visitor finds who the church is, which ministries and small groups exist, and the latest online services.',
       'I built the frontend: the home page and its sections, the about page, the ministries list and detail pages, and the small groups page. The texts and images come from Hygraph, so the church team can change them without touching the code.',

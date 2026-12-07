@@ -16,7 +16,6 @@ export type ProjectsListType = {
   technologies: string[]
   summary?: string
   role?: string
-  period?: string
   overview?: string[]
   highlights?: ProjectHighlightType[]
 }
