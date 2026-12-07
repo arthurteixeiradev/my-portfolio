@@ -1,6 +1,6 @@
 'use client'
 
-import { cn } from '@/lib/utils'
+import { cn, isActive } from '@/lib/utils'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { ProgressBar } from './ProgressBar'
@@ -66,7 +66,7 @@ export const Header = () => {
                       className={cn(
                         'rounded-full px-4 py-2 transition-all duration-300 border border-transparent',
                         'text-muted-foreground hover:text-primary hover:border-muted-foreground/15 hover:bg-muted-foreground/15',
-                        pathname === href &&
+                        isActive(pathname, href) &&
                           'text-primary border-muted-foreground/15 bg-muted-foreground/15',
                       )}
                     >
